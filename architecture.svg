@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330" role="img" aria-labelledby="t d">
+  <title id="t">mediamaster-rs crate map</title>
+  <desc id="d">Applications use the bridge and engine layers over core, probe, codec, audio, sensor and RF crates, with an agent for paging and ducking.</desc>
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#7dd3fc"/>
+    </marker>
+    <style>
+      .box { fill:#111c2e; stroke:#334155; stroke-width:1.5; rx:12 }
+      .accent { fill:#123047; stroke:#38bdf8 }
+      .t { font:600 16px Segoe UI, Arial, sans-serif; fill:#e2e8f0 }
+      .s { font:13px Segoe UI, Arial, sans-serif; fill:#94a3b8 }
+      .h { font:700 19px Segoe UI, Arial, sans-serif; fill:#f8fafc }
+      .ln { stroke:#7dd3fc; stroke-width:2; marker-end:url(#a) }
+    </style>
+  </defs>
+  <rect width="1100" height="330" fill="#0b1220"/>
+  <text x="32" y="38" class="h">Async-native media foundation: zero-FFmpeg core, typed capability layer</text>
+
+  <rect x="36" y="104" width="190" height="92" class="box accent"/>
+  <text x="56" y="138" class="t">Applications</text>
+  <text x="56" y="162" class="s">desktop · companion</text>
+  <text x="56" y="182" class="s">services</text>
+
+  <rect x="300" y="96" width="210" height="108" class="box accent"/>
+  <text x="320" y="130" class="t">Integration layer</text>
+  <text x="320" y="154" class="s">bridge · engine</text>
+  <text x="320" y="174" class="s">agent control plane</text>
+  <text x="320" y="194" class="s">ffi (runtime-free)</text>
+
+  <rect x="586" y="60" width="218" height="76" class="box"/>
+  <text x="606" y="90" class="t">Foundation</text>
+  <text x="606" y="114" class="s">core · bus · frame · codec</text>
+
+  <rect x="586" y="152" width="218" height="76" class="box"/>
+  <text x="606" y="182" class="t">Observation</text>
+  <text x="606" y="206" class="s">probe · sensors · rf · rag</text>
+
+  <rect x="586" y="244" width="218" height="66" class="box"/>
+  <text x="606" y="272" class="t">Media</text>
+  <text x="606" y="296" class="s">audio zones · paging · ducking</text>
+
+  <rect x="880" y="120" width="184" height="108" class="box accent"/>
+  <text x="900" y="156" class="t">Signage output</text>
+  <text x="900" y="180" class="s">playback plans</text>
+  <text x="900" y="200" class="s">health and analytics</text>
+
+  <line x1="226" y1="150" x2="298" y2="150" class="ln"/>
+  <line x1="510" y1="128" x2="584" y2="98" class="ln"/>
+  <line x1="510" y1="150" x2="584" y2="188" class="ln"/>
+  <line x1="510" y1="174" x2="584" y2="274" class="ln"/>
+  <line x1="804" y1="98" x2="878" y2="148" class="ln"/>
+  <line x1="804" y1="188" x2="878" y2="176" class="ln"/>
+  <line x1="804" y1="274" x2="878" y2="204" class="ln"/>
+</svg>

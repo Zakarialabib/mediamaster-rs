@@ -1,8 +1,15 @@
+<div align="center">
+
 # Mediamaster Rust
 
-A Rust workspace (Tauri+Vue frontend is separate) of zero-FFmpeg, async-native crates for a
-signage broadcasting system. One Rust workspace, many published crates — each with its own
-crates.io package and version.
+**A zero-FFmpeg, async-native media foundation for signage broadcasting.**
+
+![mediamaster crate map: bridge and engine over core, probe, codec, audio and sensor crates](architecture.svg)
+
+</div>
+
+One Rust workspace, many published crates — each with its own crates.io package
+and version. The Tauri+Vue frontend is a separate project.
 
 ```
 mediamaster-rs/
