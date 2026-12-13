@@ -1,6 +1,6 @@
 <div align="center">
 
-![SignageMaster family branding](brand.svg)
+![Built by Zakaria Labib](brand.svg)
 
 # Mediamaster Rust
 
@@ -27,15 +27,16 @@ mediamaster-rs/
 
 ![mediamaster at a glance: crates, zero FFmpeg, platforms and async core](at-a-glance.svg)
 
+![Builder card for Zakaria Labib](creator.svg)
+
+![Selected work by the builder, with private and public labels](work.svg)
+
+![How this code is built](principles.svg)
 ## Ecosystem
 
-![SignageMaster family map with creator and sibling repos](ecosystem.svg)
+![Creator and public crate ecosystem](ecosystem.svg)
 
-Created by [Zakaria Labib](https://github.com/Zakarialabib). mediamaster-rs is
-consumed by the [desktop host](https://github.com/Zakarialabib/SignageMaster)
-and the [companion](https://github.com/Zakarialabib/signagemaster-companion),
-alongside [tv-rs](https://github.com/Zakarialabib/tv-rs) and
-[cctv-rs](https://github.com/Zakarialabib/cctv-rs).
+Built and maintained by [Zakaria Labib](https://github.com/Zakarialabib). This public crate is consumed by the builder's private desktop and companion applications, alongside [tv-rs](https://github.com/Zakarialabib/tv-rs), [cctv-rs](https://github.com/Zakarialabib/cctv-rs) and [mediamaster-rs](https://github.com/Zakarialabib/mediamaster-rs).
 
 ## Crate matrix
 
