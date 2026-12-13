@@ -1,5 +1,7 @@
 <div align="center">
 
+![SignageMaster family branding](brand.svg)
+
 # Mediamaster Rust
 
 **A zero-FFmpeg, async-native media foundation for signage broadcasting.**
@@ -22,6 +24,18 @@ mediamaster-rs/
 │   └── MIGRATION.md                 # 0.2.0 → 0.3.0 breaking changes
 └── crates/                          # 11 workspace members (see below)
 ```
+
+![mediamaster at a glance: crates, zero FFmpeg, platforms and async core](at-a-glance.svg)
+
+## Ecosystem
+
+![SignageMaster family map with creator and sibling repos](ecosystem.svg)
+
+Created by [Zakaria Labib](https://github.com/Zakarialabib). mediamaster-rs is
+consumed by the [desktop host](https://github.com/Zakarialabib/SignageMaster)
+and the [companion](https://github.com/Zakarialabib/signagemaster-companion),
+alongside [tv-rs](https://github.com/Zakarialabib/tv-rs) and
+[cctv-rs](https://github.com/Zakarialabib/cctv-rs).
 
 ## Crate matrix
 

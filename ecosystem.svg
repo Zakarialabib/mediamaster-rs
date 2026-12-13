@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="300" viewBox="0 0 1040 300" role="img" aria-label="SignageMaster ecosystem">
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L7,3 z" fill="#7dd3fc"/></marker>
+    <style>
+      .box { fill:#111c2e; stroke:#334155; stroke-width:1.5; rx:10 }
+      .hub { fill:#123047; stroke:#38bdf8; stroke-width:2; rx:10 }
+      .t { font:600 14px Segoe UI, Arial, sans-serif; fill:#e2e8f0 }
+      .s { font:12px Segoe UI, Arial, sans-serif; fill:#94a3b8 }
+      .h { font:700 18px Segoe UI, Arial, sans-serif; fill:#f8fafc }
+      .ln { stroke:#7dd3fc; stroke-width:1.6; marker-end:url(#a) }
+      a { cursor:pointer }
+    </style>
+  </defs>
+  <rect width="1040" height="300" fill="#0b1220"/>
+  <text x="28" y="34" class="h">SignageMaster family â€” created by <tspan fill="#7dd3fc">Zakaria Labib</tspan></text>
+  <text x="28" y="56" class="s">Links are live when the SVG is opened directly; the README below repeats them as plain links.</text>
+  <a href="https://github.com/Zakarialabib"><rect x="370" y="78" width="300" height="54" class="hub"/><text x="392" y="101" class="t">github.com/Zakarialabib</text><text x="392" y="121" class="s">creator profile</text></a>
+  <a href="https://github.com/Zakarialabib/SignageMaster"><rect x="26" y="204" width="184" height="66" class="box"/><text x="42" y="232" class="t">SignageMaster</text><text x="42" y="254" class="s">desktop host</text></a>
+  <a href="https://github.com/Zakarialabib/signagemaster-companion"><rect x="224" y="204" width="184" height="66" class="box"/><text x="240" y="232" class="t">companion</text><text x="240" y="254" class="s">phone Â· Svelte 5</text></a>
+  <a href="https://github.com/Zakarialabib/tv-rs"><rect x="422" y="204" width="184" height="66" class="box"/><text x="438" y="232" class="t">tv-rs</text><text x="438" y="254" class="s">TV protocols</text></a>
+  <a href="https://github.com/Zakarialabib/cctv-rs"><rect x="620" y="204" width="184" height="66" class="box"/><text x="636" y="232" class="t">cctv-rs</text><text x="636" y="254" class="s">camera engine</text></a>
+  <a href="https://github.com/Zakarialabib/mediamaster-rs"><rect x="818" y="204" width="196" height="66" class="box"/><text x="834" y="232" class="t">mediamaster-rs</text><text x="834" y="254" class="s">media foundation</text></a>
+  <line x1="118" y1="204" x2="470" y2="134" class="ln"/>
+  <line x1="316" y1="204" x2="490" y2="134" class="ln"/>
+  <line x1="514" y1="204" x2="520" y2="134" class="ln"/>
+  <line x1="712" y1="204" x2="550" y2="134" class="ln"/>
+  <line x1="916" y1="204" x2="570" y2="134" class="ln"/>
+</svg>
