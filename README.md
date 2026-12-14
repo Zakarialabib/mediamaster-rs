@@ -37,7 +37,7 @@ Built and maintained by [Zakaria Labib](https://github.com/Zakarialabib). This p
 
 ## Public presence
 
-Built by [Zakaria Labib](https://github.com/Zakarialabib); published crates live at [crates.io/users/Zakarialabib](https://crates.io/users/Zakarialabib). Public crate test bench: [crateslab](https://github.com/Zakarialabib/crateslab).
+Built by [Zakaria Labib](https://github.com/Zakarialabib); published crates live at [crates.io/users/Zakarialabib](https://crates.io/users/Zakarialabib).
 
 ## Crate matrix
 
