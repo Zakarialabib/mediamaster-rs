@@ -35,6 +35,10 @@ Brand note: crate names are kept as published; no trademark clearance was perfor
 
 Built and maintained by [Zakaria Labib](https://github.com/Zakarialabib). This public crate is consumed by the builder's private desktop and companion applications, alongside [tv-rs](https://github.com/Zakarialabib/tv-rs), [cctv-rs](https://github.com/Zakarialabib/cctv-rs) and [mediamaster-rs](https://github.com/Zakarialabib/mediamaster-rs).
 
+## Public presence
+
+Built by [Zakaria Labib](https://github.com/Zakarialabib); published crates live at [crates.io/users/Zakarialabib](https://crates.io/users/Zakarialabib). Public crate test bench: [crateslab](https://github.com/Zakarialabib/crateslab).
+
 ## Crate matrix
 
 | Crate | Package | Version | Published | Purpose |
