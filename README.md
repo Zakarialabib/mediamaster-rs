@@ -1,6 +1,5 @@
 <div align="center">
 
-![Zakaria Labib](brand.svg)
 
 # Mediamaster Rust
 
@@ -25,18 +24,14 @@ mediamaster-rs/
 └── crates/                          # 11 workspace members (see below)
 ```
 
-![mediamaster at a glance: crates, zero FFmpeg, platforms and async core](at-a-glance.svg)
 
-![Builder links: GitHub and crates.io](creator.svg)
 
-![Public work by Zakaria Labib](work.svg)
 
 ![How this code is built](principles.svg)
 Brand note: crate names are kept as published; no trademark clearance was performed. `MediaMaster` is a crowded GitHub name, so treat the name as a personal project label rather than a cleared mark.
 
 ## Ecosystem
 
-![Public ecosystem: GitHub and crates.io](ecosystem.svg)
 
 Built and maintained by [Zakaria Labib](https://github.com/Zakarialabib). This public crate is consumed by the builder's private desktop and companion applications, alongside [tv-rs](https://github.com/Zakarialabib/tv-rs), [cctv-rs](https://github.com/Zakarialabib/cctv-rs) and [mediamaster-rs](https://github.com/Zakarialabib/mediamaster-rs).
 
