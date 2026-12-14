@@ -1,17 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="170" viewBox="0 0 1040 170" role="img" aria-label="Builder card">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="150" viewBox="0 0 1040 150" role="img" aria-label="Builder links">
   <defs><style>
     .h { font:700 20px Segoe UI, Arial, sans-serif; fill:#f8fafc }
-    .t { font:600 15px Segoe UI, Arial, sans-serif; fill:#e2e8f0 }
     .s { font:13px Segoe UI, Arial, sans-serif; fill:#94a3b8 }
-    .l { font:13px Segoe UI, Arial, sans-serif; fill:#7dd3fc }
+    .l { font:14px Segoe UI, Arial, sans-serif; fill:#7dd3fc }
   </style></defs>
-  <rect width="1040" height="170" fill="#0b1220"/>
-  <rect x="24" y="24" width="992" height="122" rx="12" fill="#111c2e" stroke="#334155" stroke-width="1.5"/>
-  <text x="48" y="60" class="h">Zakaria Labib</text>
-  <text x="48" y="86" class="s">Builder and maintainer. Rust, local-first LAN systems, signage and device control.</text>
-  <a href="https://github.com/Zakarialabib"><text x="48" y="120" class="l">github.com/Zakarialabib</text></a>
-  <a href="https://github.com/Zakarialabib/tv-rs"><text x="330" y="120" class="l">tv-rs</text></a>
-  <a href="https://github.com/Zakarialabib/cctv-rs"><text x="420" y="120" class="l">cctv-rs</text></a>
-  <a href="https://github.com/Zakarialabib/mediamaster-rs"><text x="510" y="120" class="l">mediamaster-rs</text></a>
-  <text x="48" y="140" class="s">Public crates below are open source. The applications named private are not public repositories.</text>
+  <rect width="1040" height="150" fill="#0b1220"/>
+  <rect x="24" y="22" width="992" height="106" rx="12" fill="#111c2e" stroke="#334155" stroke-width="1.5"/>
+  <text x="48" y="58" class="h">Built and maintained by Zakaria Labib</text>
+  <text x="48" y="84" class="s">Public identity: GitHub profile and crates.io publisher. Private applications are not linked.</text>
+  <a href="https://github.com/Zakarialabib"><text x="48" y="112" class="l">github.com/Zakarialabib</text></a>
+  <a href="https://crates.io/users/Zakarialabib"><text x="330" y="112" class="l">crates.io/users/Zakarialabib</text></a>
 </svg>

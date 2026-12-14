@@ -1,18 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="280" viewBox="0 0 1040 280" role="img" aria-label="Works by the builder">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="250" viewBox="0 0 1040 250" role="img" aria-label="Public work">
   <defs><style>
     .h { font:700 18px Segoe UI, Arial, sans-serif; fill:#f8fafc }
     .t { font:600 14px Segoe UI, Arial, sans-serif; fill:#e2e8f0 }
     .s { font:12px Segoe UI, Arial, sans-serif; fill:#94a3b8 }
-    .priv { font:600 11px Segoe UI, Arial, sans-serif; fill:#fbbf24 }
-    .pub { font:600 11px Segoe UI, Arial, sans-serif; fill:#4ade80 }
     .box { fill:#111c2e; stroke:#334155; stroke-width:1.5; rx:10 }
   </style></defs>
-  <rect width="1040" height="280" fill="#0b1220"/>
-  <text x="28" y="34" class="h">Selected work by Zakaria Labib</text>
-  <rect x="28" y="60" width="310" height="76" class="box"/><text x="46" y="88" class="t">SignageMaster</text><text x="46" y="110" class="s">desktop host application</text><text x="258" y="88" class="priv">PRIVATE</text>
-  <rect x="364" y="60" width="310" height="76" class="box"/><text x="382" y="88" class="t">Companion</text><text x="382" y="110" class="s">phone and tablet app</text><text x="592" y="88" class="priv">PRIVATE</text>
-  <rect x="700" y="60" width="312" height="76" class="box"/><text x="718" y="88" class="t">tv-rs</text><text x="718" y="110" class="s">TV protocol crates</text><text x="948" y="88" class="pub">PUBLIC</text>
-  <rect x="28" y="156" width="310" height="76" class="box"/><text x="46" y="184" class="t">cctv-rs</text><text x="46" y="206" class="s">camera engine crates</text><text x="258" y="184" class="pub">PUBLIC</text>
-  <rect x="364" y="156" width="310" height="76" class="box"/><text x="382" y="184" class="t">mediamaster-rs</text><text x="382" y="206" class="s">media foundation crates</text><text x="600" y="184" class="pub">PUBLIC</text>
-  <rect x="700" y="156" width="312" height="76" class="box"/><text x="718" y="184" class="t">More on GitHub</text><text x="718" y="206" class="s">github.com/Zakarialabib</text>
+  <rect width="1040" height="250" fill="#0b1220"/>
+  <text x="28" y="34" class="h">Public work by Zakaria Labib</text>
+  <a href="https://github.com/Zakarialabib/tv-rs"><rect x="28" y="56" width="310" height="70" class="box"/><text x="46" y="84" class="t">tv-rs</text><text x="46" y="106" class="s">Rust TV control crates</text></a>
+  <a href="https://github.com/Zakarialabib/cctv-rs"><rect x="364" y="56" width="310" height="70" class="box"/><text x="382" y="84" class="t">cctv-rs</text><text x="382" y="106" class="s">Rust camera engine crates</text></a>
+  <a href="https://github.com/Zakarialabib/mediamaster-rs"><rect x="700" y="56" width="312" height="70" class="box"/><text x="718" y="84" class="t">mediamaster-rs</text><text x="718" y="106" class="s">Rust media foundation crates</text></a>
+  <a href="https://github.com/Zakarialabib/crateslab"><rect x="28" y="146" width="310" height="70" class="box"/><text x="46" y="174" class="t">crateslab</text><text x="46" y="196" class="s">public crate test bench</text></a>
+  <a href="https://github.com/Zakarialabib/ezviz-openapi-rs"><rect x="364" y="146" width="310" height="70" class="box"/><text x="382" y="174" class="t">ezviz-openapi-rs</text><text x="382" y="196" class="s">EZVIZ Open Platform client</text></a>
+  <a href="https://crates.io/users/Zakarialabib"><rect x="700" y="146" width="312" height="70" class="box"/><text x="718" y="174" class="t">crates.io</text><text x="718" y="196" class="s">published packages</text></a>
+  <text x="28" y="238" class="s">Private applications are intentionally omitted from the public view.</text>
 </svg>
